@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nimbus — a calm place to plan, build, and ship your ideas." />
+  <title>Nimbus — Build calmly, ship boldly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#top" aria-label="Nimbus home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Nimbus
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a class="nav-cta" href="#cta">Get started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Plan · Build · Ship</p>
+        <h1>Build calmly,<br />ship boldly.</h1>
+        <p class="lead">
+          Nimbus keeps your roadmap, your tasks, and your team in one quiet
+          place — so you can focus on the work that actually matters.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cta">Start free</a>
+          <a class="btn btn-ghost" href="#workflow">See how it works</a>
+        </div>
+        <p class="hero-note">No credit card required · Free for small teams</p>
+      </div>
+      <div class="hero-panel" aria-hidden="true">
+        <div class="panel-row">
+          <span class="dot dot-a"></span>
+          <span class="bar bar-lg"></span>
+        </div>
+        <div class="panel-row">
+          <span class="dot dot-b"></span>
+          <span class="bar bar-md"></span>
+        </div>
+        <div class="panel-row">
+          <span class="dot dot-c"></span>
+          <span class="bar bar-sm"></span>
+        </div>
+        <div class="panel-progress">
+          <span style="--w: 78%"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container" id="features">
+      <h2 class="section-title">Everything in its right place</h2>
+      <p class="section-sub">
+        Three core ideas, no clutter. Nimbus stays out of your way.
+      </p>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◷</div>
+          <h3>Focused planning</h3>
+          <p>
+            Turn fuzzy ideas into clear milestones. Drag, drop, and reorder
+            without losing the thread of what you're building.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◇</div>
+          <h3>Light tasking</h3>
+          <p>
+            Tasks that feel like a to-do list, not a second job. Assign,
+            comment, and close — that's the whole flow.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⤴</div>
+          <h3>Calm shipping</h3>
+          <p>
+            Ship notes write themselves from your closed tasks, so launch day
+            is a celebration instead of a scramble.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="workflow container" id="workflow">
+      <h2 class="section-title">From idea to shipped in three steps</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <h3>Capture</h3>
+          <p>Drop every thought into your inbox. Sort it out later.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <h3>Shape</h3>
+          <p>Group ideas into milestones and assign the first owner.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">03</span>
+          <h3>Ship</h3>
+          <p>Close the loop and let Nimbus draft the release notes.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="pricing container" id="pricing">
+      <h2 class="section-title">Simple pricing</h2>
+      <p class="section-sub">Start free. Upgrade when your team grows.</p>
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>Solo</h3>
+          <p class="price"><span>$0</span>/mo</p>
+          <ul>
+            <li>1 workspace</li>
+            <li>Unlimited tasks</li>
+            <li>Community support</li>
+          </ul>
+          <a class="btn btn-ghost" href="#cta">Get started</a>
+        </article>
+        <article class="price-card price-card--featured">
+          <p class="badge">Most popular</p>
+          <h3>Team</h3>
+          <p class="price"><span>$12</span>/mo per seat</p>
+          <ul>
+            <li>Unlimited workspaces</li>
+            <li>Automatic release notes</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn btn-primary" href="#cta">Choose Team</a>
+        </article>
+        <article class="price-card">
+          <h3>Studio</h3>
+          <p class="price"><span>$29</span>/mo per seat</p>
+          <ul>
+            <li>Everything in Team</li>
+            <li>Advanced roadmaps</li>
+            <li>Dedicated onboarding</li>
+          </ul>
+          <a class="btn btn-ghost" href="#cta">Talk to us</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta container" id="cta">
+      <div class="cta-inner">
+        <h2>Ready for a quieter way to build?</h2>
+        <p>Join the teams shipping more by stressing less.</p>
+        <form class="cta-form" onsubmit="return false">
+          <label class="sr-only" for="email">Work email</label>
+          <input id="email" type="email" placeholder="you@company.com" required />
+          <button class="btn btn-primary" type="submit">Start free</button>
+        </form>
+        <p class="cta-note" id="cta-note" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Nimbus
+      </a>
+      <p class="footer-copy">© <span id="year"></span> Nimbus. Built calmly.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
